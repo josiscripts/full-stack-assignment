@@ -1,0 +1,39 @@
+
+> worklo@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.19
+   - Environments: .env.local
+   - Experiments (use with caution):
+     · optimizePackageImports
+
+   Creating an optimized production build ...
+Failed to compile.
+
+./app/api/roles/[roleId]/route.js
+Module not found: Can't resolve '@/lib/role-management-service'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./app/api/workflows/forms/responses/[id]/route.js
+Module not found: Can't resolve '@/lib/form-service'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./app/api/workflows/forms/responses/route.js
+Module not found: Can't resolve '@/lib/form-service'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./app/api/workflows/history/[historyId]/form/route.js
+Module not found: Can't resolve '@/lib/form-service'
+
+https://nextjs.org/docs/messages/module-not-found
+
+./app/api/workflows/instances/[id]/active-steps/route.js
+Module not found: Can't resolve '@/lib/workflow-execution-service'
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+> Build failed because of webpack errors

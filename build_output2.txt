@@ -1,0 +1,158 @@
+
+> worklo@1.0.0 build
+> next build
+
+   ▲ Next.js 15.5.19
+   - Environments: .env.local
+   - Experiments (use with caution):
+     · optimizePackageImports
+
+   Creating an optimized production build ...
+Route (app)                                             Size  First Load JS
+┌ ○ /                                                  448 B         103 kB
+├ ○ /_not-found                                        448 B         103 kB
+├ ƒ /accounts                                        7.45 kB         228 kB
+├ ƒ /accounts/[accountId]                            14.8 kB         287 kB
+├ ○ /admin                                           10.9 kB         230 kB
+├ ƒ /api/accounts                                      448 B         103 kB
+├ ƒ /api/accounts/[accountId]                          448 B         103 kB
+├ ƒ /api/accounts/[accountId]/client-feedback          448 B         103 kB
+├ ƒ /api/accounts/[accountId]/client-invites           448 B         103 kB
+├ ƒ /api/accounts/[accountId]/invite-client            448 B         103 kB
+├ ƒ /api/accounts/[accountId]/kanban-config            448 B         103 kB
+├ ƒ /api/accounts/[accountId]/members                  448 B         103 kB
+├ ƒ /api/accounts/[accountId]/members/[userId]         448 B         103 kB
+├ ƒ /api/accounts/members                              448 B         103 kB
+├ ƒ /api/admin/client-feedback                         448 B         103 kB
+├ ƒ /api/admin/move-system-roles                       448 B         103 kB
+├ ƒ /api/admin/rbac-diagnostics                        448 B         103 kB
+├ ƒ /api/admin/rbac-diagnostics/test                   448 B         103 kB
+├ ƒ /api/admin/superadmin                              448 B         103 kB
+├ ƒ /api/admin/time-entries                            448 B         103 kB
+├ ƒ /api/admin/time-entries/[id]                       448 B         103 kB
+├ ƒ /api/admin/workflows/connections/[connectionId]    448 B         103 kB
+├ ƒ /api/admin/workflows/nodes/[nodeId]                448 B         103 kB
+├ ƒ /api/admin/workflows/templates                     448 B         103 kB
+├ ƒ /api/admin/workflows/templates/[id]                448 B         103 kB
+├ ƒ /api/admin/workflows/templates/[id]/connections    448 B         103 kB
+├ ƒ /api/admin/workflows/templates/[id]/nodes          448 B         103 kB
+├ ƒ /api/admin/workflows/templates/[id]/steps          448 B         103 kB
+├ ƒ /api/analytics/accounts                            448 B         103 kB
+├ ƒ /api/analytics/network                             448 B         103 kB
+├ ƒ /api/analytics/overview                            448 B         103 kB
+├ ƒ /api/analytics/projects                            448 B         103 kB
+├ ƒ /api/analytics/team                                448 B         103 kB
+├ ƒ /api/analytics/time                                448 B         103 kB
+├ ƒ /api/analytics/workflows                           448 B         103 kB
+├ ƒ /api/auth/permissions                              448 B         103 kB
+├ ƒ /api/availability                                  448 B         103 kB
+├ ƒ /api/bug-reports                                   448 B         103 kB
+├ ƒ /api/capacity                                      448 B         103 kB
+├ ƒ /api/capacity/account                              448 B         103 kB
+├ ƒ /api/capacity/department                           448 B         103 kB
+├ ƒ /api/capacity/history                              448 B         103 kB
+├ ƒ /api/capacity/organization                         448 B         103 kB
+├ ƒ /api/client/accept-invite/[token]                  448 B         103 kB
+├ ƒ /api/client/portal/projects                        448 B         103 kB
+├ ƒ /api/client/portal/projects/[id]                   448 B         103 kB
+├ ƒ /api/client/portal/projects/[id]/approve           448 B         103 kB
+├ ƒ /api/client/portal/projects/[id]/feedback          448 B         103 kB
+├ ƒ /api/client/portal/projects/[id]/reject            448 B         103 kB
+├ ƒ /api/clock                                         448 B         103 kB
+├ ƒ /api/clock/discard                                 448 B         103 kB
+├ ƒ /api/clock/out                                     448 B         103 kB
+├ ƒ /api/cron/reset-demo-data                          448 B         103 kB
+├ ƒ /api/dashboard/my-accounts                         448 B         103 kB
+├ ƒ /api/dashboard/my-analytics                        448 B         103 kB
+├ ƒ /api/dashboard/my-collaborators                    448 B         103 kB
+├ ƒ /api/dashboard/my-workflows                        448 B         103 kB
+├ ƒ /api/dashboard/preferences                         448 B         103 kB
+├ ƒ /api/dashboard/recent-activity                     448 B         103 kB
+├ ƒ /api/dashboard/task-completion-trend               448 B         103 kB
+├ ƒ /api/dashboard/time-by-project                     448 B         103 kB
+├ ƒ /api/dashboard/upcoming-deadlines                  448 B         103 kB
+├ ƒ /api/departments                                   448 B         103 kB
+├ ƒ /api/invitations                                   448 B         103 kB
+├ ƒ /api/invitations/[id]                              448 B         103 kB
+├ ƒ /api/invitations/[id]/resend                       448 B         103 kB
+├ ƒ /api/invitations/accept/[token]                    448 B         103 kB
+├ ƒ /api/newsletters/published                         448 B         103 kB
+├ ƒ /api/onboarding/check-first-run                    448 B         103 kB
+├ ƒ /api/onboarding/complete-setup                     448 B         103 kB
+├ ƒ /api/onboarding/setup-token                        448 B         103 kB
+├ ƒ /api/onboarding/tutorial-progress                  448 B         103 kB
+├ ƒ /api/onboarding/tutorial-progress/check-action     448 B         103 kB
+├ ƒ /api/org-structure/departments                     448 B         103 kB
+├ ƒ /api/org-structure/roles                           448 B         103 kB
+├ ƒ /api/profile                                       448 B         103 kB
+├ ƒ /api/project-updates                               448 B         103 kB
+├ ƒ /api/projects                                      448 B         103 kB
+├ ƒ /api/projects/[projectId]                          448 B         103 kB
+├ ƒ /api/projects/[projectId]/assignments              448 B         103 kB
+├ ƒ /api/projects/[projectId]/complete                 448 B         103 kB
+├ ƒ /api/projects/[projectId]/issues                   448 B         103 kB
+├ ƒ /api/projects/[projectId]/issues/[issueId]         448 B         103 kB
+├ ƒ /api/projects/[projectId]/reopen                   448 B         103 kB
+├ ƒ /api/projects/[projectId]/stakeholders             448 B         103 kB
+├ ƒ /api/projects/[projectId]/updates                  448 B         103 kB
+├ ƒ /api/projects/[projectId]/updates/[updateId]       448 B         103 kB
+├ ƒ /api/roles                                         448 B         103 kB
+├ ƒ /api/roles/[roleId]                                448 B         103 kB
+├ ƒ /api/roles/[roleId]/assign-user                    448 B         103 kB
+├ ƒ /api/roles/[roleId]/remove-user/[userId]           448 B         103 kB
+├ ƒ /api/roles/[roleId]/unassign-user                  448 B         103 kB
+├ ƒ /api/roles/[roleId]/users                          448 B         103 kB
+├ ƒ /api/roles/reorder                                 448 B         103 kB
+├ ƒ /api/setup                                         448 B         103 kB
+├ ƒ /api/tasks                                         448 B         103 kB
+├ ƒ /api/tasks/[taskId]                                448 B         103 kB
+├ ƒ /api/time-entries                                  448 B         103 kB
+├ ƒ /api/users                                         448 B         103 kB
+├ ƒ /api/users/[id]                                    448 B         103 kB
+├ ƒ /api/users/approve                                 448 B         103 kB
+├ ƒ /api/users/pending                                 448 B         103 kB
+├ ƒ /api/workflows/forms/responses                     448 B         103 kB
+├ ƒ /api/workflows/forms/responses/[id]                448 B         103 kB
+├ ƒ /api/workflows/history/[historyId]/form            448 B         103 kB
+├ ƒ /api/workflows/instances/[id]                      448 B         103 kB
+├ ƒ /api/workflows/instances/[id]/active-steps         448 B         103 kB
+├ ƒ /api/workflows/instances/[id]/handoff              448 B         103 kB
+├ ƒ /api/workflows/instances/[id]/history              448 B         103 kB
+├ ƒ /api/workflows/instances/[id]/next-nodes           448 B         103 kB
+├ ƒ /api/workflows/instances/start                     448 B         103 kB
+├ ƒ /api/workflows/my-approvals                        448 B         103 kB
+├ ƒ /api/workflows/my-past-projects                    448 B         103 kB
+├ ƒ /api/workflows/my-pipeline                         448 B         103 kB
+├ ƒ /api/workflows/my-projects                         448 B         103 kB
+├ ƒ /api/workflows/progress                            448 B         103 kB
+├ ƒ /api/workflows/start                               448 B         103 kB
+├ ƒ /api/workflows/steps/assignments                   448 B         103 kB
+├ ƒ /auth/callback                                     448 B         103 kB
+├ ○ /dashboard                                       4.37 kB         179 kB
+├ ƒ /departments                                     7.93 kB         206 kB
+├ ƒ /departments/[departmentId]                       108 kB         313 kB
+├ ƒ /departments/[departmentId]/admin                9.02 kB         213 kB
+├ ○ /forgot-password                                  3.6 kB         177 kB
+├ ○ /icon.png                                            0 B            0 B
+├ ƒ /invite/[token]                                  5.45 kB         117 kB
+├ ○ /login                                           1.41 kB         180 kB
+├ ○ /onboarding                                         6 kB         127 kB
+├ ○ /pending-approval                                6.75 kB         181 kB
+├ ○ /profile                                         8.96 kB         184 kB
+├ ○ /projects                                        10.2 kB         274 kB
+├ ƒ /projects/[projectId]                            4.78 kB         186 kB
+├ ○ /reset-password                                  2.75 kB         173 kB
+├ ○ /setup                                           5.98 kB         183 kB
+├ ○ /signup                                            613 B         179 kB
+└ ○ /welcome                                         4.59 kB         178 kB
++ First Load JS shared by all                         103 kB
+  ├ chunks/1255-795c4b3bf3b2c5e7.js                  45.9 kB
+  ├ chunks/4bd1b696-100b9d70ed4e49c1.js              54.2 kB
+  └ other shared chunks (total)                      2.49 kB
+
+
+ƒ Middleware                                         56.5 kB
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+
